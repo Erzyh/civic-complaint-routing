@@ -1,0 +1,75 @@
+{
+  "n_cases": 30,
+  "n_ratings": 210,
+  "totals": {
+    "operational": 137,
+    "proposed": 53,
+    "indeterminate": 20
+  },
+  "fleiss_kappa_3cat": 0.1267,
+  "human_majority_counts": {
+    "operational": 23,
+    "proposed": 5,
+    "tie": 1,
+    "indeterminate": 1
+  },
+  "flags": {
+    "same_department_family_after_normalisation": 2,
+    "proposed_is_general_office": 8
+  },
+  "human_vs_judge_on_clear_majority": {
+    "judge_Llama-3.3-70B-Instruct-Turbo": {
+      "n": 28,
+      "percent_agreement": 0.8214,
+      "cohen_kappa": null,
+      "judge_says_proposed": 0,
+      "humans_say_proposed": 5,
+      "both_proposed": 0,
+      "both_operational": 23
+    },
+    "judge_gpt-oss-120b": {
+      "n": 28,
+      "percent_agreement": 0.8571,
+      "cohen_kappa": 0.2911,
+      "judge_says_proposed": 1,
+      "humans_say_proposed": 5,
+      "both_proposed": 1,
+      "both_operational": 23
+    },
+    "judge_unanimous": {
+      "n": 28,
+      "percent_agreement": 0.8214,
+      "cohen_kappa": null,
+      "judge_says_proposed": 0,
+      "humans_say_proposed": 5,
+      "both_proposed": 0,
+      "both_operational": 23
+    }
+  },
+  "votes_by_subgroup": {
+    "all": {
+      "cases": 30,
+      "operational": 137,
+      "proposed": 53,
+      "indeterminate": 20
+    },
+    "proposed_general_office": {
+      "cases": 8,
+      "operational": 31,
+      "proposed": 25,
+      "indeterminate": 0
+    },
+    "same_family": {
+      "cases": 2,
+      "operational": 12,
+      "proposed": 1,
+      "indeterminate": 1
+    },
+    "other": {
+      "cases": 20,
+      "operational": 94,
+      "proposed": 27,
+      "indeterminate": 19
+    }
+  }
+}

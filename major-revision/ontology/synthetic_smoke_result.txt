@@ -1,0 +1,13 @@
+THINKING False
+아파트 앞 도로에 포트홀이 생겨서 차량    exp=도로과      S2=차량등록사업소     x top5=O S3=도로과         O S4=도로과         O clause=3 err=
+밤마다 공사장 소음이 너무 심해서 잠을    exp=환경관리과    S2=도시재생과       x top5=x S3=도로과         x S4=도로과         x clause=3 err=
+불법 현수막이 사거리에 잔뜩 걸려 있어요   exp=가로정비과    S2=가로정비과       O top5=O S3=도로과         x S4=가로정비과       O clause=5 err=
+공무원이 민원 처리 중 금품을 요구했습니   exp=감사담당관    S2=감사담당관       O top5=O S3=감사담당관       O S4=감사담당관       O clause=5 err=
+맨홀에서 하수가 역류해서 악취가 납니다.   exp=하수과      S2=시민소통관       x top5=x S3=하수과         O S4=하수과         O clause=13 err=
+버스 배차 간격이 너무 깁니다. 노선 증   exp=도시교통과    S2=도시교통과       O top5=O S3=도로과         x S4=도시교통과       O clause=2 err=
+음식물 쓰레기 수거가 일주일째 안 되고    exp=자원순환과    S2=자원순환과       O top5=O S3=환경관리과       x S4=자원순환과       O clause=2 err=
+수돗물에서 녹물이 나옵니다.          exp=수도과      S2=시민소통관       x top5=x S3=수도과         O S4=수도과         O clause=7 err=
+국도 옆 지방도에 포트홀이 커서 사고 위   exp=도로       S2=도로철도항공과     O top5=O S3=도로철도항공과     O S4=도로건설과       O clause=5 err=
+도청 공무원의 부당한 업무처리를 신고합니   exp=감사위원회    S2=소방청렴감사과     x top5=O S3=소방청렴감사과     x S4=충청남도 감사위원회(감사위원장)O clause=24 err=
+하천 제방이 무너질 것 같습니다. 정비해   exp=하천       S2=하천과         O top5=O S3=하천과         O S4=하천개발과       O clause=2 err=
+공장 굴뚝에서 매연이 나와 대기오염이 심   exp=대기환경과    S2=서북부대기분석팀    x top5=O S3=대기환경과       O S4=대기환경과       O clause=33 err=

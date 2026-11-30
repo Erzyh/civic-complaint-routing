@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below and this repository."
+title: "civic-complaint-routing: code and data for 'Label Noise as Sociotechnical Artefact'"
+type: software
+license: MIT
+repository-code: "https://github.com/Erzyh/civic-complaint-routing"
+# doi: add the Zenodo DOI once the record is published
+authors:
+  - family-names: Gil
+    given-names: Hyeonwoo
+    orcid: "https://orcid.org/0009-0003-5860-6742"
+    affiliation: "Hongik University"
+  - family-names: Kim
+    given-names: Junggi
+    orcid: "https://orcid.org/0009-0006-9770-8495"
+    affiliation: "Hongik University"
+  - family-names: Hwang
+    given-names: Janghyuck
+    orcid: "https://orcid.org/0009-0004-6488-1350"
+    affiliation: "Hongik University"
+  - family-names: Kang
+    given-names: Shinjin
+    orcid: "https://orcid.org/0000-0002-3839-5947"
+    affiliation: "Hongik University"
+    email: directx@hongik.ac.kr
+keywords:
+  - civic complaint routing
+  - digital government
+  - label noise
+  - neuro-symbolic AI
+  - large language models
+  - ontology
+preferred-citation:
+  type: article
+  title: "Label Noise as Sociotechnical Artefact: An Explainable Neuro-Symbolic Framework for Civic Complaint Routing in Digital Government"
+  journal: "Digital Government: Research and Practice"
+  publisher:
+    name: "ACM"
+  year: 2026
+  # doi: add the article DOI when ACM assigns it
+  authors:
+    - family-names: Gil
+      given-names: Hyeonwoo
+      orcid: "https://orcid.org/0009-0003-5860-6742"
+    - family-names: Kim
+      given-names: Junggi
+      orcid: "https://orcid.org/0009-0006-9770-8495"
+    - family-names: Hwang
+      given-names: Janghyuck
+      orcid: "https://orcid.org/0009-0004-6488-1350"
+    - family-names: Kang
+      given-names: Shinjin
+      orcid: "https://orcid.org/0000-0002-3839-5947"

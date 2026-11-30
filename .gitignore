@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+*.log
+!major-revision/ontology/FREEZE.log
+*.err
+*_smoke.csv

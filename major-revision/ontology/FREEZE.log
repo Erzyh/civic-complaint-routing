@@ -1,0 +1,19 @@
+FREEZE 2026-10-15T10:11:36  (before any routing output is scored; labels not yet compared to predictions)
+router model: Qwen/Qwen3.5-9B, thinking off, temperature 0, seed 42, TOP_K 5; S4 candidates = S3 pick + BM25 top-5
+validation so far: synthetic complaints only (ontology/synthetic_smoke_result.txt)
+0e8732f8593a0b13ff194eb1e3018fcc346f8d04bb8c13f24db292e560727b27  experiments/route_v2.py
+15613d842ea2caf4c6e682873e9d0feb616c89a254f8807ddbf4e60e393f5bf6  experiments/build_ontology.py
+f59f94b13c774e83196ac443a7a073b7aef3cc9b3aed98d6dd40295d7a9f4b75  experiments/label_map_v2.py
+8b4e42e453f789991783ac53130fc148afb9280d0e4765277ee1efab14930b7e  experiments/analyze_v2.py
+a506bbb6572e404867dcfb761b21c69845b221d568af525b56502d73219a152b  ontology/versions/index.json
+b40c8d53363424307634c400dd2b9f6e2c23965510476e5152d347a3086443d9  ontology/label_map.csv
+dcda7a7b71b8d3edb33fa7c7ebc196c2ce945e2254a7ad87c4a2dc3334443eda  ontology/PROTOCOL.md
+a0439a10f1059abc60b5edaa1f0c808d99185ce72e39a085ffa5a3247f692c93  ontology/versions/chungnam_base.json
+38c9fa394610b829fc9fbc8765dad76eed927c569d38a177b2e2c6b8fb161f95  ontology/versions/gwangmyeong_1277.json
+57d91d31af31ab9621503fe01267e6e9c62eaebe6c5009e75f1d3955673f4904  ontology/versions/gwangmyeong_1282.json
+5ceb28cb3b09d98c2d9ced47662fca0684b806358f844e725c6ab54a644bdd9a  ontology/versions/gwangmyeong_base.json
+32a41a3b7e1ff06a0a21e5671c18d4f8116176eea29dd74d786b8392a4c5bfd2  ontology/sources/chungnam_saumubunjang.md
+8d5896dcfc9294362146d025aab0f59c60f0f7b506f88c57b5798b91af49060a  ontology/sources/gwangmyeong_saumubunjang.md
+ffdcc51d85353dd4d70557e70ece9365155aa4719b5e760c38cdd30c1d8bcaae  ontology/sources/gwangmyeong_saumubunjang_1277.md
+92319ff7bbeb4de86b29af3e27d11f62b89d560c770cbaa7b5931db6b9a392b3  ontology/sources/gwangmyeong_saumubunjang_1282.md
+POST-FREEZE 2026-10-15T13:14:46: analyze_v2.py extended with scoring-only additions (majority baseline S0 judged like other systems, Macro/weighted F1, balanced accuracy, per-unit recall, confusions, clause validity). Routing outputs and frozen files unchanged.

@@ -1,0 +1,169 @@
+{
+  "retrieval_date": "2026-10-15",
+  "copyright_note": "저작권법 제7조(보호받지 못하는 저작물): 법령·조례·규칙은 저작권 보호 대상 아님",
+  "files": {
+    "gwangmyeong_saumubunjang.md": {
+      "government": "경기도 광명시",
+      "statute_name": "광명시 행정기구 및 정원 조례 시행규칙",
+      "rule_number": "경기도광명시규칙 제1288호",
+      "promulgation_date": "2023-10-10",
+      "effective_date": "2023-10-10",
+      "amendment_type": "일부개정",
+      "in_force_until": "2024-07-07 (superseded by 경기도광명시규칙 제1306호, 시행 2024-07-08, 전부개정)",
+      "version_fit": "In force throughout 2023-10-10..2024-07-07, i.e. covers June 2024 (end of complaint data). Complaints before 2023-10-10 fell under earlier versions (e.g. 제1282호 시행 2023-05-16, 제1277호 시행 2022-12-26).",
+      "where_duties_are": "별표 1(본청 소통관ㆍ기획관ㆍ담당관ㆍ과), 별표 2(직속기관=보건소), 별표 3(사업소) — HWP attachments; text extracted from HWP table cells",
+      "annex_headers": {
+        "별표1": "〈개정 2023. 10. 10〉",
+        "별표2": "〈개정 2022. 3. 2〉",
+        "별표3": "〈개정 2023. 10. 10〉"
+      },
+      "law_go_kr_ordinSeq": "1930217",
+      "urls": [
+        "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=1930217",
+        "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1930217",
+        "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=151760245",
+        "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=151760247",
+        "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=151760249",
+        "https://www.law.go.kr/LSW/ordinScListR.do?menuId=3&subMenuId=27&tabMenuId=139&section=ordinNm&outmax=200&pg=1&q=%EA%B4%91%EB%AA%85%EC%8B%9C%20%ED%96%89%EC%A0%95%EA%B8%B0%EA%B5%AC%20%EB%B0%8F%20%EC%A0%95%EC%9B%90%20%EC%A1%B0%EB%A1%80%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99"
+      ],
+      "n_departments": 53,
+      "n_departments_by_annex": {
+        "1": 39,
+        "2": 3,
+        "3": 11
+      },
+      "n_items": 604,
+      "other_versions_ordinSeq": {
+        "2024-07-08 제1306호 전부개정": "1955395",
+        "2023-05-16 제1282호": "1820483",
+        "2022-12-26 제1277호": "1763721",
+        "2022-04-19 제1271호": "1702701",
+        "2022-03-02 제1266호": "1691289",
+        "2021-10-07 제1262호": "1633503",
+        "2021-06-10 제1254호": "1604993",
+        "2020-12-22 제1248호": "1555577",
+        "2019-12-20 제1225호": "1435191"
+      }
+    },
+    "chungnam_saumubunjang.md": {
+      "government": "충청남도",
+      "statute_name": "충청남도 행정기구 및 정원 운영에 관한 조례 시행규칙",
+      "rule_number": "충청남도규칙 제3503호",
+      "promulgation_date": "2023-04-24",
+      "effective_date": "2023-04-24 (소방본부ㆍ소방서ㆍ119특수대응단ㆍ안전체험관 등 소방 관련 개정사항은 부칙 제1조 단서에 따라 2023-06-30 시행)",
+      "amendment_type": "일부개정",
+      "in_force_until": "2023-06-29 (next: 충청남도규칙 제3512호, 시행 2023-06-30, 일부개정)",
+      "version_fit": "In force at the end of the complaint data (2023-05). Data starting 2012 spans many earlier organisational versions; law.go.kr search list for this exact title only returns versions from 2022-12-31 (제3493호 전부개정) onward.",
+      "where_duties_are": "본문 조문 (각 조의 '○○과장은 다음 사항을 관장/분장한다' 항 아래 호)",
+      "law_go_kr_ordinSeq": "1803963",
+      "urls": [
+        "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=1803963",
+        "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1803963",
+        "https://www.law.go.kr/LSW/ordinScListR.do?menuId=3&subMenuId=27&tabMenuId=139&section=ordinNm&outmax=200&pg=1&q=%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%ED%96%89%EC%A0%95%EA%B8%B0%EA%B5%AC%20%EB%B0%8F%20%EC%A0%95%EC%9B%90%20%EC%9A%B4%EC%98%81%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%A1%B0%EB%A1%80%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99"
+      ],
+      "n_departments": 160,
+      "n_departments_by_chapter": {
+        "본청": 65,
+        "직속기관": 57,
+        "사업소": 32,
+        "출장소": 3,
+        "합의제행정기관": 3
+      },
+      "n_items": 3090,
+      "other_versions_ordinSeq": {
+        "2022-12-31 제3493호 전부개정": "1771971",
+        "2023-06-30 제3512호": "1829135",
+        "2023-12-31 제3531호": "1899589",
+        "2024-05-10 제3539호": "1927095"
+      }
+    }
+  },
+  "historical_versions": {
+    "gwangmyeong_saumubunjang_1277.md": {
+      "government": "경기도 광명시",
+      "statute_name": "광명시 행정기구 및 정원 조례 시행규칙",
+      "rule_number": "경기도광명시규칙 제1277호",
+      "promulgation_date": "2022-12-26",
+      "effective_date": "2022-12-26",
+      "amendment_type": "일부개정",
+      "in_force_period": "2022-12-26 ~ 2023-05-15 (next: 제1282호, 시행 2023-05-16)",
+      "law_go_kr_ordinSeq": "1763721",
+      "urls": [
+        "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=1763721",
+        "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1763721",
+        "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=151760167",
+        "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=151760169",
+        "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=151760171"
+      ],
+      "where_duties_are": "별표 1(본청 소통관ㆍ담당관ㆍ과), 별표 2(직속기관), 별표 3(사업소) — HWP attachments of this version; table-cell text extracted verbatim",
+      "annex_headers": {
+        "별표1": "〔별표 1〕〈개정 2022. 12. 26〉",
+        "별표2": "〔별표 2〕〈개정 2022. 3. 2〉",
+        "별표3": "〔별표 3〕〈개정 2022. 12. 26〉"
+      },
+      "n_departments": 53,
+      "n_departments_by_annex": {
+        "1": 38,
+        "2": 3,
+        "3": 12
+      },
+      "n_items": 596,
+      "caveats": [
+        "부칙: '이 규칙은 공포한 날부터 시행하되, 최초 인사발령일부터 적용한다.' — actual application starts at the first personnel order on/after 2022-12-26.",
+        "별표 2 header is 〈개정 2022. 3. 2〉 (unchanged since 제1266호); 별표 1·3 are 〈개정 2022. 12. 26〉."
+      ]
+    },
+    "gwangmyeong_saumubunjang_1282.md": {
+      "government": "경기도 광명시",
+      "statute_name": "광명시 행정기구 및 정원 조례 시행규칙",
+      "rule_number": "경기도광명시규칙 제1282호",
+      "promulgation_date": "2023-05-16",
+      "effective_date": "2023-05-16",
+      "amendment_type": "일부개정",
+      "in_force_period": "2023-05-16 ~ 2023-10-09 (next: 제1288호, 시행 2023-10-10)",
+      "law_go_kr_ordinSeq": "1820483",
+      "urls": [
+        "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=1820483",
+        "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1820483",
+        "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=151760235",
+        "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=151760237",
+        "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=151760239"
+      ],
+      "where_duties_are": "별표 1~3 HWP attachments of this version",
+      "annex_headers": {
+        "별표1": "〔별표 1〕〈개정 2022. 12. 26〉",
+        "별표2": "〔별표 2〕〈개정 2022. 3. 2〉",
+        "별표3": "〔별표 3〕〈개정 2022. 12. 26〉"
+      },
+      "n_departments": 53,
+      "n_departments_by_annex": {
+        "1": 38,
+        "2": 3,
+        "3": 12
+      },
+      "n_items": 596,
+      "caveats": [
+        "제1282호 amended only body 제7조제2항 (홍보담당관 개방형직위 추가) and 제11조제2항 (평생학습원장 개방형직위 신설); 별표 1~3 not amended.",
+        "The 별표 1~3 HWP files attached to this version are byte-identical (same MD5) to those of 제1277호, so duty content is identical to gwangmyeong_saumubunjang_1277.md.",
+        "부칙: '이 규칙은 공포한 날부터 시행한다.'"
+      ]
+    },
+    "chungnam_2012_2022_NOT_COLLECTED": {
+      "government": "충청남도",
+      "statute_name": "충청남도 행정기구 및 정원 운영에 관한 조례 시행규칙 (pre-2022-12-31 versions)",
+      "status": "not available on law.go.kr or elis.go.kr; no file written",
+      "findings": [
+        "The rule kept the same title before 2022 (cited as 「충청남도 행정기구 및 정원 운영에 관한 조례 시행규칙」 제71조제5항 in the 2012 훈령 and 제74조제5항 in the 2016 훈령); the 제3493호 전부개정 page lists 부칙 of 규칙 제3405호(2019-12-30), 3409, 3420, 3432, 3444, 3448, 3456, 3475, 3481(2022-04-11), 3486(2022-08-10).",
+        "law.go.kr ordinHstListR for ordinId 2129247 starts at 제3493호 (2022-12-31); title/body searches return no earlier 충청남도 시행규칙 versions (only the 조례, which contains 실국-level duties only).",
+        "elis.go.kr alrNo 44000053007067 history also starts at histNo 063 = 제3493호; earlier histNo pages are not served.",
+        "Until 2013-06-09, sub-unit 분장사무 were in 훈령 「충청남도 지방공무원 정원배정 및 분장사무에 관한 규정」 (elis alrNo 44000054006010; 2012-07-01 version = 훈령 제1283호, 시행 2012-06-20, histNo 024) as 별표 6 '도 본청·직속기관·사업소 세부 분장사무 내역'. That 별표 is only an ELIS attachment fetched via CSRF-token POST (fnAttListDown), which was outside the allowed scope, so it was not downloaded. 훈령 제1313호 (2013-06-10, 전부개정) removed the 분장사무 provisions.",
+        "Nearest available full text: 제3493호 (시행 2022-12-31, law.go.kr ordinSeq 1771971) — not in force on any Y-07-01 in 2012..2022."
+      ],
+      "urls": [
+        "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=1771971",
+        "https://www.elis.go.kr/allalr/selectAlrBdtOne?alrNo=44000053007067&histNo=063&menuNm=allalr",
+        "https://www.elis.go.kr/allalr/selectAlrBdtOne?alrNo=44000054006010&histNo=024&menuNm=allalr"
+      ]
+    }
+  }
+}

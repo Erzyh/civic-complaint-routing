@@ -1,0 +1,6 @@
+[
+ {"gov": "gwangmyeong", "file": "gwangmyeong_1277.json", "rule": "경기도광명시규칙 제1277호", "from": "2022-12-26", "to": "2023-05-15"},
+ {"gov": "gwangmyeong", "file": "gwangmyeong_1282.json", "rule": "경기도광명시규칙 제1282호", "from": "2023-05-16", "to": "2023-10-09"},
+ {"gov": "gwangmyeong", "file": "gwangmyeong_base.json", "rule": "경기도광명시규칙 제1288호", "from": "2023-10-10", "to": "2024-07-07"},
+ {"gov": "chungnam", "file": "chungnam_base.json", "rule": "충청남도규칙 제3503호 (2012–2022 versions not retrievable; used for all years with label crosswalk)", "from": "2012-01-01", "to": "2023-12-31"}
+]
