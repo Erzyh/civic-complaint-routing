@@ -4,7 +4,7 @@
 Routing in Digital Government</b></p>
 
 <p align="center">
-  <!-- add the Zenodo DOI badge (https://zenodo.org/badge/DOI/<doi>.svg) once the record is published -->
+  <a href="https://doi.org/10.5281/zenodo.24687198"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24687198.svg" alt="DOI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-blue.svg" alt="Code: MIT"></a>
   <a href="requirements.txt"><img src="https://img.shields.io/badge/python-3.13-3776AB.svg" alt="Python 3.13"></a>
   <a href="CITATION.cff"><img src="https://img.shields.io/badge/cite-CITATION.cff-green.svg" alt="Cite"></a>
@@ -143,5 +143,6 @@ files to run. The cases were drawn from an earlier version of the pipeline (see 
 ## Licence and citation
 
 Code is under the MIT licence (`LICENSE`). The complaint data remain under the terms of their original providers. Cite
-the paper and the Zenodo record; `CITATION.cff` carries the metadata and GitHub's "Cite this repository"
+the paper and the Zenodo record (DOI [10.5281/zenodo.24687198](https://doi.org/10.5281/zenodo.24687198));
+`CITATION.cff` carries the metadata and GitHub's "Cite this repository"
 button reads it. Authors, affiliations and funding are listed in `AUTHORS.md`.

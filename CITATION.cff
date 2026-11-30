@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite the paper below and this repository."
+message: "Please cite the paper."
 title: "civic-complaint-routing: code and data for 'Label Noise as Sociotechnical Artefact'"
 type: software
 license: MIT
 repository-code: "https://github.com/Erzyh/civic-complaint-routing"
-# doi: add the Zenodo DOI once the record is published
+doi: 10.5281/zenodo.24687198
 authors:
   - family-names: Gil
     given-names: Hyeonwoo
